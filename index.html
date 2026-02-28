@@ -188,7 +188,7 @@
         <div class="max-w-5xl mx-auto relative z-10">
             <div class="inline-flex items-center px-4 py-2 rounded-full bg-slate-800/50 border border-slate-700/50 text-blue-400 text-sm font-bold tracking-widest uppercase mb-8 backdrop-blur-md shadow-inner shadow-white/5 animate-pulse">
                 <span class="w-2 h-2 rounded-full bg-blue-400 mr-2 animate-ping"></span>
-                2025届学员实现高比例斩获名企 Offer
+                2025届毕业学员已实现99%+获得 Offer
             </div>
             
             <h1 class="text-6xl md:text-8xl font-black tracking-tight mb-8 leading-[1.1]">
@@ -221,6 +221,14 @@
                     <span class="text-2xl font-black font-sans text-white drop-shadow-[0_0_10px_rgba(255,255,255,0.2)]">HUAWEI</span>
                     <span class="text-2xl font-black font-sans text-white drop-shadow-[0_0_10px_rgba(255,255,255,0.2)]">JD.com 京东</span>
                     <span class="text-2xl font-black font-sans text-white drop-shadow-[0_0_10px_rgba(255,255,255,0.2)]">Bytedance</span>
+                </div>
+                
+                <!-- 新增：查看真实Offer按钮 -->
+                <div class="mt-12 flex justify-center">
+                    <button onclick="showOfferModal()" class="group relative px-6 py-3 rounded-full border border-slate-700 bg-slate-800/40 hover:bg-slate-800/80 text-slate-300 text-sm font-bold tracking-wide transition-all duration-300 flex items-center justify-center gap-2 hover:text-white shadow-lg hover:shadow-[0_0_20px_rgba(59,130,246,0.15)] hover:border-blue-500/50 backdrop-blur-md">
+                        <i class="fas fa-folder-open text-blue-400 group-hover:scale-110 transition-transform"></i>
+                        <span>点击预约查看优途 2025 年全年学员真实原始 Offer</span>
+                    </button>
                 </div>
             </div>
         </div>
@@ -576,13 +584,49 @@
                     </div>
                 </div>
 
-                <!-- Stage 4 -->
+                <!-- Stage 4 (New) -->
+                <div class="glass-panel p-8 md:p-10 relative overflow-hidden group hover:border-orange-500/50 transition-all duration-500">
+                    <div class="absolute top-0 right-0 w-64 h-64 bg-orange-500/10 rounded-full blur-3xl -z-10 group-hover:bg-orange-500/20 transition-colors"></div>
+                    <div class="flex flex-col md:flex-row gap-8 lg:gap-12">
+                        <!-- Left Info -->
+                        <div class="md:w-1/3 lg:w-1/4">
+                            <div class="inline-block px-4 py-1.5 rounded-lg bg-orange-500/20 text-orange-400 text-xs font-black tracking-widest uppercase mb-4 border border-orange-500/30 shadow-[0_0_10px_rgba(249,115,22,0.2)]">第四阶段 STAGE 04</div>
+                            <h3 class="text-2xl font-black text-white mb-4 leading-snug">AI辅助编程与部署上线</h3>
+                            <p class="text-sm text-slate-400 leading-relaxed">打破设计边界。掌握 Cursor 与 Gemini 等大模型代码能力，将设计图转化为真实的前端网页并部署上线，实现独立全栈闭环交付。</p>
+                        </div>
+                        <!-- Right Content -->
+                        <div class="md:w-2/3 lg:w-3/4 grid md:grid-cols-2 gap-6">
+                            <!-- Block 1 -->
+                            <div class="bg-slate-800/40 p-6 rounded-2xl border border-slate-700/50 hover:bg-slate-800/60 transition-colors">
+                                <h4 class="text-white font-bold mb-4 flex items-center text-[15px]"><i class="fas fa-code text-orange-400 w-6"></i> AI 代码生成与前端赋能</h4>
+                                <ul class="text-sm text-slate-400 space-y-2.5">
+                                    <li class="flex items-start"><span class="text-orange-500 mr-2 mt-0.5">◆</span> <span><strong class="text-slate-200">前端框架思维：</strong>理解 HTML/CSS/JS 基础运行逻辑，建立与开发无缝沟通的底层语境</span></li>
+                                    <li class="flex items-start"><span class="text-orange-500 mr-2 mt-0.5">◆</span> <span><strong class="text-slate-200">大模型编程环境：</strong>配置 Cursor 编译器与 Gemini 接口，打造设计与代码融合的 AI 工作台</span></li>
+                                    <li class="flex items-start"><span class="text-orange-500 mr-2 mt-0.5">◆</span> <span><strong class="text-slate-200">Prompt 咒语工程：</strong>掌握向 AI 下达精准开发指令的技巧，生成高质量的结构组件代码</span></li>
+                                    <li class="flex items-start"><span class="text-orange-500 mr-2 mt-0.5">◆</span> <span><strong class="text-slate-200">视觉 1:1 还原：</strong>结合 TailwindCSS 等现代样式框架，让 AI 像素级还原 Figma 高保真设计稿</span></li>
+                                </ul>
+                            </div>
+                            <!-- Block 2 -->
+                            <div class="bg-slate-800/40 p-6 rounded-2xl border border-slate-700/50 hover:bg-slate-800/60 transition-colors">
+                                <h4 class="text-white font-bold mb-4 flex items-center text-[15px]"><i class="fas fa-server text-orange-400 w-6"></i> 动态交互与云端公网部署</h4>
+                                <ul class="text-sm text-slate-400 space-y-2.5">
+                                    <li class="flex items-start"><span class="text-orange-500 mr-2 mt-0.5">◆</span> <span><strong class="text-slate-200">JS 动态交互：</strong>利用 AI 轻松编写页面滚动、点击动效及数据校验等复杂动态交互逻辑</span></li>
+                                    <li class="flex items-start"><span class="text-orange-500 mr-2 mt-0.5">◆</span> <span><strong class="text-slate-200">Debug 调试心法：</strong>掌握通过 AI 大脑快速定位并修复前端代码报错（Bug）的核心方法论</span></li>
+                                    <li class="flex items-start"><span class="text-orange-500 mr-2 mt-0.5">◆</span> <span><strong class="text-slate-200">云端一键部署：</strong>将本地项目推送到 Vercel / Netlify 等云平台，获取真实可访问的公网链接</span></li>
+                                    <li class="flex items-start"><span class="text-orange-500 mr-2 mt-0.5">◆</span> <span><strong class="text-slate-200">作品集压倒性优势：</strong>面试时直接发送真实上线的交互网页，对仅有静态图片的候选人形成降维打击</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Stage 5 (Originally Stage 4) -->
                 <div class="glass-panel p-8 md:p-10 relative overflow-hidden group hover:border-pink-500/50 transition-all duration-500">
                     <div class="absolute top-0 right-0 w-64 h-64 bg-pink-500/10 rounded-full blur-3xl -z-10 group-hover:bg-pink-500/20 transition-colors"></div>
                     <div class="flex flex-col md:flex-row gap-8 lg:gap-12">
                         <!-- Left Info -->
                         <div class="md:w-1/3 lg:w-1/4">
-                            <div class="inline-block px-4 py-1.5 rounded-lg bg-pink-500/20 text-pink-400 text-xs font-black tracking-widest uppercase mb-4 border border-pink-500/30 shadow-[0_0_10px_rgba(236,72,153,0.2)]">第四阶段 STAGE 04</div>
+                            <div class="inline-block px-4 py-1.5 rounded-lg bg-pink-500/20 text-pink-400 text-xs font-black tracking-widest uppercase mb-4 border border-pink-500/30 shadow-[0_0_10px_rgba(236,72,153,0.2)]">第五阶段 STAGE 05</div>
                             <h3 class="text-2xl font-black text-white mb-4 leading-snug">终极跃迁：高薪就业与终身护航</h3>
                             <p class="text-sm text-slate-400 leading-relaxed">告别求职焦虑。从大厂级作品集重塑、高压模拟面试到入职后的专业指导，为你构建坚实的求职护城河。</p>
                         </div>
@@ -823,8 +867,91 @@
         </button>
     </div>
 
+    <!-- 预约查看 Offer 弹出框 -->
+    <div id="offerModal" class="hidden fixed inset-0 z-[100] flex items-center justify-center bg-black/60 backdrop-blur-sm transition-opacity duration-300 opacity-0" onclick="if(event.target === this) hideOfferModal()">
+        <div class="glass-panel p-8 max-w-md w-full mx-4 relative transform scale-95 transition-transform duration-300 bg-slate-900 border-blue-500/30 shadow-2xl">
+            <button onclick="hideOfferModal()" class="absolute top-4 right-4 text-slate-400 hover:text-white transition-colors">
+                <i class="fas fa-times text-xl"></i>
+            </button>
+            <div class="text-center">
+                <div class="w-16 h-16 bg-blue-500/20 rounded-full flex items-center justify-center mx-auto mb-4 border border-blue-500/30 shadow-[0_0_15px_rgba(59,130,246,0.2)]">
+                    <i class="fas fa-folder-open text-3xl text-blue-400"></i>
+                </div>
+                <h3 class="text-2xl font-black text-white mb-3">预约查看真实 Offer</h3>
+                <p class="text-slate-400 mb-6 leading-relaxed text-sm">添加老师微信：135-1024-0205 <br>预约查看优途 2025 年学员原始 Offer 记录</p>
+                <div class="bg-slate-800/80 p-4 rounded-xl border border-slate-700 mb-6 relative overflow-hidden">
+                    <div class="absolute inset-0 bg-gradient-to-r from-blue-500/5 to-purple-500/5"></div>
+                    <div class="text-3xl font-black text-white tracking-wider text-glow-animated relative z-10">135-1024-0205</div>
+                </div>
+                <button onclick="copyWeChatFromModal(this)" class="btn-primary-glow w-full text-white font-bold py-3.5 rounded-xl transition flex items-center justify-center gap-2 text-lg">
+                    <i class="fas fa-copy"></i> 一键复制微信号
+                </button>
+            </div>
+        </div>
+    </div>
+
     <!-- 交互脚本 -->
     <script>
+        // 弹出框显示控制
+        function showOfferModal() {
+            const modal = document.getElementById('offerModal');
+            const modalContent = modal.querySelector('div.glass-panel');
+            modal.classList.remove('hidden');
+            // 触发重绘以应用过渡动画
+            void modal.offsetWidth;
+            modal.classList.remove('opacity-0');
+            modalContent.classList.remove('scale-95');
+            modalContent.classList.add('scale-100');
+        }
+
+        // 弹出框隐藏控制
+        function hideOfferModal() {
+            const modal = document.getElementById('offerModal');
+            const modalContent = modal.querySelector('div.glass-panel');
+            modal.classList.add('opacity-0');
+            modalContent.classList.remove('scale-100');
+            modalContent.classList.add('scale-95');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+            }, 300);
+        }
+
+        // 弹出框内的专用复制逻辑
+        function copyWeChatFromModal(btn) {
+            const wechatId = "13510240205";
+            const textArea = document.createElement("textarea");
+            textArea.value = wechatId;
+            textArea.style.position = "fixed";
+            textArea.style.opacity = "0"; 
+            document.body.appendChild(textArea);
+            textArea.focus();
+            textArea.select();
+            
+            try {
+                const successful = document.execCommand('copy');
+                document.body.removeChild(textArea);
+                
+                if(successful) {
+                    const originalHTML = btn.innerHTML;
+                    const originalClasses = btn.className;
+                    
+                    btn.innerHTML = '<i class="fas fa-check-circle text-lg"></i> 复制成功，去微信添加';
+                    btn.className = originalClasses.replace('btn-primary-glow', '') + ' bg-emerald-500 shadow-[0_0_20px_rgba(16,185,129,0.5)] transition-all duration-300';
+                    
+                    setTimeout(() => {
+                        btn.innerHTML = originalHTML;
+                        btn.className = originalClasses;
+                    }, 3000);
+                } else {
+                    throw new Error('Copy failed');
+                }
+            } catch (err) {
+                if (document.body.contains(textArea)) document.body.removeChild(textArea);
+                alert("请手动添加微信号：135-1024-0205");
+            }
+        }
+
+        // 原有的全局复制逻辑
         function copyWeChat() {
             const wechatId = "13510240205";
             const textArea = document.createElement("textarea");
